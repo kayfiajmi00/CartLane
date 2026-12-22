@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
-    <script src="app.js?v=admin-login-fix-2" defer></script>
+    <script src="app.js?v=cart-persistence-drawer-fix-1" defer></script>
 </head>
 
 <body>
@@ -480,16 +480,7 @@
       <div id="signedInView" class="hidden"><p id="signedInGreeting"></p><button id="customerLogout" class="account-button" type="button">Sign out</button><div id="customerOrders" class="customer-orders"></div></div>
     </section></div>
 
-    <!-- ADMIN PORTAL -->
-    <div class="modal-overlay hidden" id="adminModal"><section class="admin-panel">
-      <button class="close-btn" id="closeAdmin" aria-label="Close">×</button>
-      <div id="adminLoginView"><span class="eyebrow">CARTLANE MANAGEMENT</span><h2>Admin portal</h2><p>Sign in to review customer orders and print invoices.</p>
-        <form id="adminLoginForm"><label for="adminUser">Admin email</label><input id="adminUser" type="text" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="admin@cartlane.com"><label for="adminPass">Password</label><input id="adminPass" type="password" required autocomplete="current-password" placeholder="Enter password"><button class="checkout-btn" type="submit">Sign in to dashboard</button><small class="admin-demo-note">Private management access. Keep these demo credentials confidential and replace them before deployment.</small></form><p id="adminLoginError" class="form-error"></p>
-      </div>
-      <div id="adminDashboard" class="hidden"><div class="admin-heading"><div><span class="eyebrow">OVERVIEW</span><h2>Order dashboard</h2></div><button id="adminLogout" class="account-button">Log out</button></div>
-        <div class="admin-stats" id="adminStats"></div><div class="admin-toolbar"><input id="adminSearch" placeholder="Search order, customer or email"><select id="adminStatusFilter"><option value="all">All statuses</option><option>Received</option><option>Processing</option><option>Shipped</option><option>Delivered</option><option>Cancelled</option></select></div><div id="adminOrders" class="admin-orders"></div>
-      </div>
-    </section></div>
+
 
 </body>
 </html>
