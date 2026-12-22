@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CartLane — Discover your everyday favorites.">
+    <title>CartLane | Discover More</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js?v=admin-login-fix-2" defer></script>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <p>✨ SPECIAL OFFER — GET 15% OFF YOUR FIRST ORDER</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#" class="logo" id="homeLogo">CartLane<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#offers">Offers</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="account-button" id="openAccount" type="button">Account</button>
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button>
+
+            <button class="cart-button" id="openCart" aria-label="Open shopping bag">
+                <svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+                <span>Bag</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <span class="eyebrow">THE NEW SEASON COLLECTION</span>
+
+                <h1>
+                    A little more<br>
+                    <em>you.</em> A lot more style.
+                </h1>
+
+                <p>
+                    Discover thoughtfully selected pieces
+                    that make everyday moments feel special.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#collections" class="primary-btn">
+                        Explore Collection ↗
+                    </a>
+                    <span class="hero-note">Curated for your lifestyle.</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&auto=format&fit=crop&q=85"
+                        alt="Fashion collection"
+                    >
+                </div>
+
+                <div class="hero-floating">
+                    <span>NEW SEASON</span>
+                    <strong>15% OFF</strong>
+                    <small>For your first order</small>
+                </div>
+
+                <div class="hero-circle">C.</div>
+            </div>
+
+        </section>
+
+        <!-- TRUST STRIP -->
+        <section class="trust-strip">
+            <div>✦ Thoughtfully Selected</div>
+            <div>✦ Easy Shopping</div>
+            <div>✦ Secure Checkout</div>
+            <div>✦ Everyday Essentials</div>
+        </section>
+
+        <!-- CATEGORY SHORTCUTS -->
+        <section class="category-section" id="collections">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE YOUR INTERESTS</span>
+                    <h2>Shop by category<span>.</span></h2>
+                </div>
+                <p>Find your next favorite thing.</p>
+            </div>
+
+            <div class="category-cards">
+
+                <button class="category-tile" data-group="electronics">
+                    <div class="category-art electronics-art">
+                        <span>01</span>
+                        <img class="category-photo" data-category-photo="electronics" alt="electronics collection" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Electronics</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+                <button class="category-tile" data-group="jewelry">
+                    <div class="category-art jewelry-art">
+                        <span>02</span>
+                        <img class="category-photo" data-category-photo="jewelry" alt="jewelry collection" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Jewelry</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+                <button class="category-tile" data-group="mens">
+                    <div class="category-art men-art">
+                        <span>03</span>
+                        <img class="category-photo" data-category-photo="mens" alt="mens collection" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Men's Style</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+                <button class="category-tile" data-group="womens">
+                    <div class="category-art women-art">
+                        <span>04</span>
+                        <img class="category-photo" data-category-photo="womens" alt="womens collection" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Women's Style</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+                <button class="category-tile" data-group="accessories">
+                    <div class="category-art accessories-art">
+                        <span>05</span>
+                        <img class="category-photo" data-category-photo="accessories" alt="bags and accessories collection" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Bags &amp; Accessories</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+                <button class="category-tile" data-group="groceries">
+                    <div class="category-art groceries-art">
+                        <span>06</span>
+                        <img class="category-photo" data-category-photo="groceries" alt="groceries and fresh finds" loading="lazy">
+                    </div>
+                    <div class="category-tile-info">
+                        <strong>Groceries &amp; Fresh Finds</strong>
+                        <span>Explore collection ↗</span>
+                    </div>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- OFFERS -->
+        <section class="offer-banner" id="offers">
+            <div>
+                <span class="eyebrow">A LITTLE TREAT FOR YOU</span>
+                <h2>Good finds.<br><em>Better prices.</em></h2>
+                <p>Discover selected pieces at special prices.</p>
+                <button class="offer-button" id="shopOffers">
+                    Shop discounted items ↗
+                </button>
+            </div>
+
+            <div class="offer-decoration">
+                <span>15%</span>
+                <small>OFF</small>
+            </div>
+        </section>
+
+        <!-- HOME PRODUCT SHELVES -->
+        <section class="shelves-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">HANDPICKED FOR YOU</span>
+                    <h2>Featured finds<span>.</span></h2>
+                </div>
+                <button class="text-button" id="viewAllFeatured">
+                    View all products ↗
+                </button>
+            </div>
+
+            <div id="featuredGrid" class="product-grid"></div>
+
+            <div class="top-selling-heading">
+                <div>
+                    <span class="eyebrow">CUSTOMER FAVOURITES</span>
+                    <h2>Top selling products<span>.</span></h2>
+                    <p>The most-loved picks from our current catalogue.</p>
+                </div>
+                <span class="top-selling-mark">✦ BEST OF CARTLANE</span>
+            </div>
+            <div id="topSellingGrid" class="product-grid"></div>
+
+            <div class="section-heading shelf-heading">
+                <div>
+                    <span class="eyebrow">DISCOVER MORE</span>
+                    <h2>Explore our collections<span>.</span></h2>
+                </div>
+            </div>
+
+            <div id="homeShelves">
+                <div class="loading-state">Preparing your collections...</div>
+            </div>
+
+        </section>
+
+        <!-- ALL PRODUCTS VIEW -->
+        <section class="all-products-section hidden" id="allProducts">
+
+            <div class="all-products-heading">
+                <div>
+                    <span class="eyebrow">THE COMPLETE COLLECTION</span>
+                    <h2 id="listingTitle">All Products.</h2>
+                    <p id="resultsCount">Discover something you love.</p>
+                </div>
+
+                <button class="text-button" id="backHome">
+                    ← Back to home
+                </button>
+            </div>
+
+            <div class="listing-controls">
+
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-group="all">All</button>
+                    <button class="filter-btn" data-group="electronics">Electronics</button>
+                    <button class="filter-btn" data-group="jewelry">Jewelry</button>
+                    <button class="filter-btn" data-group="mens">Men's</button>
+                    <button class="filter-btn" data-group="womens">Women's</button>
+                </div>
+
+                <div class="listing-tools">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search products..."
+                    >
+
+                    <select id="sortSelect">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="discount">Biggest Discount</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div id="productGrid" class="product-grid"></div>
+
+            <p id="emptyMessage" class="empty-message hidden">
+                No products found. Try another search.
+            </p>
+
+        </section>
+
+        <!-- CUSTOMER REVIEWS -->
+        <section class="reviews-section" id="reviews">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">KIND WORDS</span>
+                    <h2>Little notes from our customers<span>.</span></h2>
+                </div>
+                <p>What shoppers say about their CartLane experience.</p>
+            </div>
+            <div class="review-grid">
+                <article class="review-card">
+                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p>“The collection feels thoughtfully selected, and finding something I like was so easy.”</p>
+                    <div class="review-author"><span class="review-avatar">A</span><div><strong>Amelia R.</strong><small>Style &amp; accessories</small></div></div>
+                </article>
+                <article class="review-card">
+                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p>“A clean shopping experience. I could compare products and keep track of my bag without any hassle.”</p>
+                    <div class="review-author"><span class="review-avatar">J</span><div><strong>Jordan M.</strong><small>Everyday essentials</small></div></div>
+                </article>
+                <article class="review-card">
+                    <div class="review-stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                    <p>“Love having different categories in one place. The product details and ratings are helpful.”</p>
+                    <div class="review-author"><span class="review-avatar">S</span><div><strong>Sam K.</strong><small>Online shopper</small></div></div>
+                </article>
+            </div>
+            <p class="review-disclaimer">Sample reviews shown for this demo store.</p>
+        </section>
+
+        <!-- OUR STORY -->
+        <section class="story-section" id="our-story">
+            <div class="story-copy">
+                <span class="eyebrow">THE STORY BEHIND THE LANE</span>
+                <h2>A simpler way to find the things you love<span>.</span></h2>
+                <p>CartLane began with a simple idea: shopping for everyday favourites should feel inspiring, clear and effortless. We imagined one welcoming place where style, useful technology, little accessories and everyday essentials could sit side by side.</p>
+                <p>That idea became CartLane — a thoughtfully organised online shopping experience built around discovery, convenience and the joy of finding something just right. We’re still growing, learning and improving, one collection at a time.</p>
+                <span class="story-signoff">Thoughtful finds. Everyday favourites. <strong>That’s CartLane.</strong></span>
+            </div>
+            <div class="story-note"><span>OUR PROMISE</span><strong>Good finds.<br>Clear choices.<br>A better everyday.</strong><i>CartLane.</i></div>
+        </section>
+
+        <!-- CUSTOMER SUPPORT -->
+        <section class="support-section" id="help">
+            <div>
+                <span class="eyebrow">WE’RE HERE TO HELP</span>
+                <h2>Need a hand with your order?</h2>
+                <p>Questions about a product, your bag or checkout? Send our support team a message.</p>
+            </div>
+            <a class="support-link" href="mailto:support@cartlane.com?subject=CartLane%20Customer%20Support">Email customer support ↗</a>
+            <small>Demo contact: support@cartlane.com — replace with your real support email before publishing.</small>
+        </section>
+
+        <section class="care-details" aria-label="Customer care information">
+            <article class="care-card" id="contact-us"><span class="eyebrow">CUSTOMER CARE</span><h3>Contact us</h3><p>Need help choosing a product, checking an order or using the website? Our customer care team is here to help.</p><a href="mailto:support@cartlane.com?subject=CartLane%20Customer%20Care">support@cartlane.com ↗</a><small>Demo support address — update it with your official business email before launch.</small></article>
+            <article class="care-card" id="shipping-info"><span class="eyebrow">DELIVERY</span><h3>Shipping information</h3><p>Delivery availability, cost and estimated arrival time depend on the destination and the delivery service selected at checkout.</p><p>Before placing an order, review the delivery details shown at checkout. For this demo store, no live courier booking or delivery tracking is connected yet.</p></article>
+            <article class="care-card" id="returns"><span class="eyebrow">SHOP WITH CONFIDENCE</span><h3>Returns &amp; exchanges</h3><p>If an item arrives damaged or you have a concern about what you received, contact customer care with your order details and a description of the issue.</p><p>Return windows, eligibility and exchange arrangements must be confirmed in the store’s official policy before real orders are accepted. This demo does not process returns automatically.</p></article>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter">
+            <span class="eyebrow">STAY IN THE LOOP</span>
+            <h2>A little inspiration,<br><em>straight to your inbox.</em></h2>
+            <p>Discover new arrivals, special offers and more.</p>
+
+            <form id="newsletterForm">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe ↗</button>
+            </form>
+            <small id="newsletterMessage">No spam. Just the good stuff.</small>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="logo">CartLane<span>.</span></a>
+                <p>Thoughtful finds. Everyday favourites.<br>Make room for things you love.</p>
+                <div class="footer-social"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram">ig</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Pinterest">p</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook">f</a></div>
+            </div>
+            <div class="footer-column"><h3>Shop</h3><a href="#collections">All collections</a><a href="#offers">Special offers</a><a href="#homeShelves">Best sellers</a></div>
+            <div class="footer-column"><h3>Customer care</h3><a href="#contact-us">Contact us</a><a href="#shipping-info">Shipping information</a><a href="#returns">Returns &amp; exchanges</a><a href="#reviews">Customer reviews</a></div>
+            <div class="footer-column"><h3>About CartLane</h3><a href="#our-story">Our story</a><a href="#newsletterForm">Join our community</a><a href="mailto:support@cartlane.com">Get in touch</a></div>
+        </div>
+        <div class="footer-trust"><span>✦ Thoughtfully selected</span><span>↗ Easy browsing</span><span>♡ Customer-first support</span><span>▣ Secure checkout experience</span></div>
+        <div class="footer-bottom"><span>© 2026 CartLane. All rights reserved.</span><span>Made for your everyday.</span><div><a href="#help">Privacy</a><a href="#help">Terms</a></div></div>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- CART DRAWER -->
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">YOUR SHOPPING BAG</span>
+                <h2>Your Bag <span id="drawerCount">(0)</span></h2>
+            </div>
+            <button class="close-btn" id="closeCart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-summary" id="cartSummary">
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="subtotal">$0.00</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Tax (8%)</span>
+                <strong id="tax">$0.00</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <strong id="shipping">$0.00</strong>
+            </div>
+
+            <p class="shipping-note" id="shippingNote">
+                Free shipping on orders over $100.
+            </p>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <strong id="total">$0.00</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutButton">
+                Continue to checkout ↗
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay hidden" id="checkoutModal">
+
+        <div class="checkout-modal">
+
+            <button class="close-btn modal-close" id="closeModal">×</button>
+
+            <div id="checkoutForm">
+
+                <span class="eyebrow">YOUR CARTLANE CHECKOUT</span>
+                <h2>Let’s make it yours.</h2>
+                <p>Review your items, choose delivery and leave us your details.</p>
+                <div class="checkout-progress"><span class="progress-step active">01 <small>Details</small></span><i></i><span class="progress-step active">02 <small>Delivery</small></span><i></i><span class="progress-step active">03 <small>Confirm</small></span></div>
+                <div class="checkout-review" id="checkoutReview"></div>
+                <form id="orderForm">
+                    <div class="checkout-fields">
+                        <div><label for="customerName">Full Name</label><input id="customerName" type="text" placeholder="Your name" autocomplete="name" required></div>
+                        <div><label for="customerEmail">Email Address</label><input id="customerEmail" type="email" placeholder="you@example.com" autocomplete="email" required readonly></div>
+                    </div>
+                    <label for="customerPhone">Phone number</label><input id="customerPhone" type="tel" placeholder="Your phone number" autocomplete="tel" required><label for="customerAddress">Delivery Address</label>
+                    <textarea id="customerAddress" rows="3" placeholder="Street, city, postal code" autocomplete="street-address" required></textarea>
+                    <div class="checkout-fields">
+                        <div><label for="deliveryChoice">Delivery option</label><select id="deliveryChoice"><option value="standard">Standard delivery — $0</option><option value="express">Express delivery — $5</option></select></div>
+                        <div><label for="paymentChoice">Payment method</label><select id="paymentChoice"><option value="cod">Cash on delivery</option><option value="card">Credit / Debit Card</option></select></div>
+                    </div>
+                    <div class="card-gateway-notice hidden" id="cardGatewayNotice"><strong>Card payment is not connected yet.</strong><span>To accept a real card payment, CartLane needs a secure payment gateway. No card details should be entered on this demo page. Choose Cash on delivery for this demo order.</span></div>
+                    <div class="checkout-total"><span>Order total</span><strong id="checkoutTotal">$0.00</strong></div>
+                    <small class="checkout-demo-note">Demo checkout only. Cash on delivery orders can be previewed; card payments require a secure gateway integration.</small>
+                    <button type="submit" class="checkout-btn" id="placeOrderButton">Place my order ↗</button>
+                </form>
+            </div>
+
+            <div id="orderSuccess" class="order-success hidden">
+                <div class="success-icon">✓</div>
+                <h2>Order confirmed!</h2>
+                <p>Thank you for shopping with CartLane.</p>
+                <p id="orderNumber" class="order-number"></p>
+                <button id="finishOrder" class="checkout-btn">Continue Shopping</button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ACCOUNT / ORDER HISTORY -->
+    <div class="modal-overlay hidden" id="accountModal"><section class="account-panel">
+      <button class="close-btn" id="closeAccount" aria-label="Close">×</button>
+      <span class="eyebrow">CARTLANE ACCOUNT</span><h2 id="accountTitle">Welcome to CartLane.</h2>
+      <p id="accountIntro">Create an account or sign in to continue shopping and track your orders.</p>
+      <div id="authForms">
+        <form id="customerLoginForm"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" required autocomplete="email" placeholder="you@example.com"><label for="loginPassword">Password</label><input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Your password"><button class="checkout-btn" type="submit">Sign in &amp; continue</button><small>New to CartLane? <button type="button" class="text-action" id="showRegister">Create an account</button></small></form>
+        <form id="customerRegisterForm" class="hidden"><label for="registerName">Full name</label><input id="registerName" required autocomplete="name" placeholder="Your full name"><label for="registerEmail">Email address</label><input id="registerEmail" type="email" required autocomplete="email" placeholder="you@example.com"><label for="registerPassword">Create password</label><input id="registerPassword" type="password" minlength="6" required autocomplete="new-password" placeholder="At least 6 characters"><label for="registerPhone">Phone number</label><input id="registerPhone" type="tel" autocomplete="tel" placeholder="Your phone number"><button class="checkout-btn" type="submit">Create account</button><small>Already registered? <button type="button" class="text-action" id="showLogin">Sign in</button></small></form>
+        <p id="authError" class="form-error"></p>
+      </div>
+      <div id="signedInView" class="hidden"><p id="signedInGreeting"></p><button id="customerLogout" class="account-button" type="button">Sign out</button><div id="customerOrders" class="customer-orders"></div></div>
+    </section></div>
+
+    <!-- ADMIN PORTAL -->
+    <div class="modal-overlay hidden" id="adminModal"><section class="admin-panel">
+      <button class="close-btn" id="closeAdmin" aria-label="Close">×</button>
+      <div id="adminLoginView"><span class="eyebrow">CARTLANE MANAGEMENT</span><h2>Admin portal</h2><p>Sign in to review customer orders and print invoices.</p>
+        <form id="adminLoginForm"><label for="adminUser">Admin email</label><input id="adminUser" type="text" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="admin@cartlane.com"><label for="adminPass">Password</label><input id="adminPass" type="password" required autocomplete="current-password" placeholder="Enter password"><button class="checkout-btn" type="submit">Sign in to dashboard</button><small class="admin-demo-note">Private management access. Keep these demo credentials confidential and replace them before deployment.</small></form><p id="adminLoginError" class="form-error"></p>
+      </div>
+      <div id="adminDashboard" class="hidden"><div class="admin-heading"><div><span class="eyebrow">OVERVIEW</span><h2>Order dashboard</h2></div><button id="adminLogout" class="account-button">Log out</button></div>
+        <div class="admin-stats" id="adminStats"></div><div class="admin-toolbar"><input id="adminSearch" placeholder="Search order, customer or email"><select id="adminStatusFilter"><option value="all">All statuses</option><option>Received</option><option>Processing</option><option>Shipped</option><option>Delivered</option><option>Cancelled</option></select></div><div id="adminOrders" class="admin-orders"></div>
+      </div>
+    </section></div>
+
+</body>
+</html>
