@@ -1,0 +1,12 @@
+{
+  "name": "cartlane",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CartLane storefront demo in plain HTML, CSS and JavaScript",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
